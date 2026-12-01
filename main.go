@@ -39,7 +39,7 @@ type APIResponse struct {
 	Error   string      `json:"error,omitempty"`
 }
 
-type URLStore struct {
+type URLStore struct { 
 	mu      sync.RWMutex
 	records map[string]*URLRecord
 	baseURL string
