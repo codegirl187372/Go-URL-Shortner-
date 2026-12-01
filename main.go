@@ -54,7 +54,7 @@ func NewURLStore(baseURL string) *URLStore {
 
 func (s *URLStore) Create(originalURL, customAlias string) (*URLRecord, error) {
 	s.mu.Lock()
-	defer s.mu.Unlock()
+	defer s.mu.Unlock() 
 
 	code := customAlias
 	if code != "" {
